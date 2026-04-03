@@ -13,9 +13,9 @@ struct ContentView: View {
                     Label("Hot This Week", systemImage: "flame.fill")
                 }
 
-            DealsView()
+            OutfitterPicksView()
                 .tabItem {
-                    Label("Deals", systemImage: "tag.fill")
+                    Label("Outfitters", systemImage: "star.fill")
                 }
 
             AccountView()
